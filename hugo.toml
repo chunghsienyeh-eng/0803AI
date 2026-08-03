@@ -1,0 +1,59 @@
+baseURL = 'https://example.org/'
+languageCode = 'zh-tw'
+title = '我的個人部落格'
+theme = 'PaperMod'
+
+[params]
+    env = 'production'
+    title = '我的個人部落格'
+    description = '歡迎來到我的個人部落格 - 記錄生活、技術與想法'
+    keywords = ['Blog', 'Hugo', 'PaperMod', 'Blog']
+    author = '部落格主人'
+    
+    # 顯示「閱讀時間」與首頁摘要
+    ShowReadingTime = true
+    ShowShareButtons = true
+    ShowPostNavLinks = true
+    ShowBreadCrumbs = true
+    ShowCodeCopyButtons = true
+    
+    # 預設主題模式 (auto, dark, light)
+    defaultTheme = 'auto'
+    
+    # 首頁 Profile 模式 (自訂自介)
+    [params.profileMode]
+        enabled = true
+        title = '哈囉！我是部落格主人 👋'
+        subtitle = '這是一個使用 Hugo 與 PaperMod 建立的個人部落格。'
+        imageUrl = '' # 可以之後放個人頭像
+        imageWidth = 120
+        imageHeight = 120
+        imageTitle = 'Avatar'
+        
+        [[params.profileMode.buttons]]
+            name = '瀏覽文章'
+            url = 'posts/'
+        [[params.profileMode.buttons]]
+            name = '關於我'
+            url = 'about/'
+
+# 主選單設定
+[[menu.main]]
+    name = '文章歸檔'
+    url = 'posts/'
+    weight = 10
+
+[[menu.main]]
+    name = '標籤'
+    url = 'tags/'
+    weight = 20
+
+[[menu.main]]
+    name = '分類'
+    url = 'categories/'
+    weight = 30
+
+[[menu.main]]
+    name = '關於'
+    url = 'about/'
+    weight = 40
